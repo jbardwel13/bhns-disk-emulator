@@ -1,0 +1,57 @@
+{
+  "bounds": {
+    "bh_mass_Msun": [
+      2.78,
+      14.7
+    ],
+    "disk_mass_Msun": [
+      0.0101,
+      0.287
+    ],
+    "alpha": [
+      0.0317,
+      0.0984
+    ],
+    "compactness": [
+      0.556,
+      1.314
+    ]
+  },
+  "targets": {
+    "fdisk": {
+      "activation": "silu",
+      "style": "plain",
+      "layers": 4,
+      "metric": "raw",
+      "spread_p95": 0.0053942395176022045
+    },
+    "mwv": {
+      "activation": "silu",
+      "style": "plain",
+      "layers": 2,
+      "metric": "raw",
+      "spread_p95": 0.0013501407114677425
+    },
+    "vinf": {
+      "activation": "silu",
+      "style": "plain",
+      "layers": 2,
+      "metric": "velocity_from_log10",
+      "spread_p95": 0.0015371166929361402
+    },
+    "X_La": {
+      "activation": "silu",
+      "style": "plain",
+      "layers": 3,
+      "metric": "log10",
+      "spread_p95": 0.21569817132135616
+    },
+    "final_Ye": {
+      "activation": "silu",
+      "style": "residual",
+      "layers": 4,
+      "metric": "raw",
+      "spread_p95": 0.007252316357523973
+    }
+  }
+}
