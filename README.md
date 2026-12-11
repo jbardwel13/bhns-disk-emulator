@@ -2,7 +2,7 @@
 
 Predicts five disk-wind ejecta quantities from the initial conditions of a black hole – neutron star post-merger disk. Choose `lhd30` for the three-parameter model or `lhd100` for the seven-parameter model. 
 
-This repository accompanies *Emulating disk ejecta from black hole-neutron star mergers* by [Joseph Bardwell and Rodrigo Fernández (2026), Physical Review D, in press](https://doi.org/10.1103/kgq4-t663).
+This repository accompanies *Emulating disk ejecta from black hole-neutron star mergers* by [Joseph Bardwell and Rodrigo Fernández (2026), Physical Review D, in press](https://doi.org/10.1103/kgq4-t663), [arXiv:2612.15674](https://arxiv.org/abs/2612.15674)
 
 **Citation:** If you use the emulator or the simulation data in your research, please cite the paper and the [BH–NS disk ejecta emulator repository](https://github.com/jbardwel13/bhns-disk-emulator).
 
@@ -78,7 +78,7 @@ Extrapolation checks compare each internal input to the observed minimum and max
 
 ## Citation
 
-[Bardwell, J. & Fernández, R. (2026), Physical Review D, in press](https://doi.org/10.1103/kgq4-t663).
+[Bardwell, J. & Fernández, R. (2026), Physical Review D, in press](https://doi.org/10.1103/kgq4-t663), [arXiv:2612.15674](https://arxiv.org/abs/2612.15674)
 
 ## Boundary and dispersion warnings
 
